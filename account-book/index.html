@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人记账本 Personal Account Book</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <script src="JavaScript/app.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>我的账本</h1>
+        <p class="subtitle">记录每一笔收支，掌控生活节奏</p>
+        <div class="account-records">
+            <div class="account-record">
+                <p class="record-title">本周收入</p>
+                <p class="record-value income-value" style="color:green;">0</p>
+                <p class="record-amount income-amount">共0笔</p>
+            </div>
+            <div class="account-record">
+                <p class="record-title">本周支出</p>
+                <p class="record-value expense-value" style="color:red;">0</p>
+                <p class="record-amount expense-amount">共0笔</p>
+            </div>
+            <div class="account-record">
+                <p class="record-title">本周结余</p>
+                <p class="record-value balance-value">0</p>
+                <p class="record-amount balance-amount">共0笔</p>
+            </div>
+        </div>
+        <div class="account-action">
+            <div class="account-action-title">记一笔</div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label>类型</label>
+                    <div class="action-btn-group">
+                        <button class="action-btn">收入</button>
+                        <button class="action-btn">支出</button>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>金额</label>
+                    <input type="number" class="account-amount" placeholder="请输入金额（元）">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label>分类</label>
+                    <select class="account-category">
+                        <option value="餐饮美食">餐饮美食</option>
+                        <option value="交通出行">交通出行</option>
+                        <option value="购物消费">购物消费</option>
+                        <option value="娱乐休闲">娱乐休闲</option>
+                        <option value="生活日用">生活日用</option>
+                        <option value="医疗健康">医疗健康</option>
+                        <option value="工资薪资">工资薪资</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>日期</label>
+                    <input type="date" class="account-date">
+                </div>
+                <div class="form-group">
+                    <label>备注</label>
+                    <input type="text" class="account-note" placeholder="请输入备注">
+                </div>
+            </div>
+            <div class="form-row">
+                <button class="submit-btn">提交</button>
+            </div>
+        </div>
+        <div class="account-history">
+            <div class="account-history-title">本周记录</div>
+            <div class="account-history-type">
+                <div class="history-btn-group">
+                    <button class="history-btn">全部</button>
+                    <button class="history-btn">收入</button>
+                    <button class="history-btn">支出</button>
+                </div>
+                <span class="history-date">15点37分</span>
+            </div>
+            <div class="account-history-list">
+                <div class="history-item">
+                    <div class="item-left">
+                        <div class="item-logo">😊</div>
+                        <div class="item-info">
+                            <p class="item-category">测试</p>
+                            <p class="item-note">后续有数据会覆盖</p>
+                        </div>
+                    </div>
+                    <div class="item-right">
+                        <div class="item-detail">
+                            <p class="item-amount">-25.00</p>
+                            <p class="item-date">2023-10-01</p>
+                        </div>
+                        <button class="delete-btn">×</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="week-expense">
+            <div class="week-expense-title">本周支出</div>
+            <div class="week-expense-chart">
+                <div class="bar-wrap">
+                    <div class="bar"></div>
+                    <div class="bar-label">星期一</div>
+                </div>
+                <div class="bar-wrap">
+                    <div class="bar"></div>
+                    <div class="bar-label">星期二</div>
+                </div>
+                <div class="bar-wrap">
+                    <div class="bar"></div>
+                    <div class="bar-label">星期三</div>
+                </div>
+                <div class="bar-wrap">
+                    <div class="bar"></div>
+                    <div class="bar-label">星期四</div>
+                </div>
+                <div class="bar-wrap">
+                    <div class="bar"></div>
+                    <div class="bar-label">星期五</div>
+                </div>
+                <div class="bar-wrap">
+                    <div class="bar"></div>
+                    <div class="bar-label">星期六</div>
+                </div>  
+                <div class="bar-wrap">
+                    <div class="bar"></div>
+                    <div class="bar-label">星期日</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
