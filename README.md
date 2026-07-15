@@ -7,7 +7,17 @@
 | 项目 | 说明 |
 |---|---|
 | [login-test](login-test/README.md) | 登录校验功能练习 |
-| [account-book](account-book/README.md) | 个人记账本（待补充） |
+| [account-book](account-book/README.md) | 个人记账本 |
+
+## 页面效果
+
+### 登录功能
+
+![登录功能](login-test/images/login-screenshot.png)
+
+### 个人记账本
+
+![个人记账本](account-book/images/account-book-screenshot.png)
 
 ## 技术栈
 
